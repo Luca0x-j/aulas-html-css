@@ -1,0 +1,33 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+
+    background-color: #101a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    color: rgb(255, 255, 255);
+    background: rgba(0, 255, 255, 0.884);
+    padding: 20px 50px;
+    text-decoration: none;
+    border: 7px;
+    box-shadow: 0 0 5px cyan,
+     0 0 25px cyan;
+}
+
+a:hover {
+    border: 7px;
+    box-shadow: 0 0 5px cyan,
+    0 0 25px cyan, 0 0 50px cyan,
+    0 0 100px cyan, 0 0 200px cyan;
+}

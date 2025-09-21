@@ -1,0 +1,17 @@
+.fundo {
+    width: 1200px;
+    height: 550px;
+    background-color: rgb(189, 184, 184);
+    background-image: url(https://static.vecteezy.com/ti/vetor-gratis/t1/7677104-fundo-branco-com-padrao-geometrico-azul-e-linha-branca-gratis-vetor.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: rgb(8, 8, 8);
+    font-size: 50px;
+}
+/*BACKGROUND-COLOR MUDAR A COR DA (BOX OU FUNDO) ex:background-color: black;
+  BACKGROUND-IMAGE ADICIONA UMA IMAGEM NO (BOX OU FUNDO) [ex:background-image: url(imagem);]
+  BACKGROUND-REPEAT REPERTIR IMAGEM OU NÃO REPETIR IMAGEM (REPETIR NO EIXO X OU Y) [ex:background-repeat: no-repeat;]
+  BACKGROUND-POSITION ESCOLHE QUAL POSICÃO A (IMAGEM VAI FICAR OU BOX) [ex:background-position: center, right, left e top;]
+  BACKGROUND-SIZE TAMANHO DA (BOX OU DA IMAGEM) [ex:background-size: cover, contain e px;]

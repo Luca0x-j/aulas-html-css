@@ -1,0 +1,46 @@
+.bordar {
+    border: 9px solid red;
+    margin-bottom: 7px;
+}
+
+.bordar-top {
+    border-top: 9px solid black;
+    margin-bottom: 7px;
+}
+
+.bordar-bottom {
+    border-bottom: 9px solid greenyellow;
+    margin-bottom: 7px;
+}
+
+.bordar-left {
+    border-left: 9px solid yellow;
+    margin-bottom: 7px;
+}
+
+.bordar-right {
+    border-right: 9px solid blue;
+    margin-bottom: 7px;
+}
+
+.bordar-total {
+    border-bottom: 9px solid red;
+    border-top: 9px solid blue;
+    border-left: 9px solid yellow;
+    border-right: 9px solid yellowgreen;
+    margin-bottom: 7px;
+}
+
+.bordar-diferente {
+    border-bottom: 9px inset red;
+    border-top: 9px dotted blue;
+    border-left: 9px dashed yellow;
+    border-right: 9px double yellowgreen;
+    margin-bottom: 7px;
+}
+/* [SOLID] LINHA RETA */
+/* [DOTTED] EM PONTINHOS */
+/* [DOUBLE] DUAS LINHAS */
+/* [DASHED] LINHAS TRACEJADA */
+/* [INSET] PARA DENTRO */
+/* [GROOVER] */

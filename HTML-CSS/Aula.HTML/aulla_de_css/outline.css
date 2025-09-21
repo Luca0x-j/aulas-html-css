@@ -1,0 +1,8 @@
+/* OUTLINE E UMA BORDA POR FORA = TIPOS: SOLID, DOUBLE, DOTTED E DASHED*/
+.outlin-1 {
+    outline-style: double;
+    outline-color: red;
+    border: 10px solid black;
+    outline-width: 12px;
+    outline-offset: 2px;
+}

@@ -1,0 +1,61 @@
+body {
+    background-color: aliceblue;
+}
+
+.diply-box {
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+span {
+    background-color: rgb(75, 75, 241);
+    width: 100px;
+    height: 100px;
+    display: inline;
+}
+
+button {
+    display: inline-block;
+    background-color: aquamarine;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+}
+
+/* Valores pré-compostos 
+display: block;
+display: inline;
+display: inline-block;
+display: flex;
+display: inline-flex;
+display: grid;
+display: inline-grid;
+display: flow-root;
+
+  Geração de caixas 
+display: none;
+display: contents;
+
+  Sintaxe de dois valores 
+display: block flow;
+display: inline flow;
+display: inline flow-root;
+display: block flex;
+display: inline flex;
+display: block grid;
+display: inline grid;
+display: block flow-root;
+
+  Outros valores 
+display: table;
+display: table-row;  todos os elementos da tabela têm um valor de exibição CSS equivalente 
+display: list-item;
+
+  Valores globais 
+display: inherit;
+display: initial;
+display: revert;
+display: revert-layer;
+display: unset; */

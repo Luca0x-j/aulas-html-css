@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button {
+    padding: 60px 100px;
+    background-color: #282828;
+    color: aliceblue;
+    border-radius: 120px;
+    text-decoration: none;
+}
+
+.button span {
+    font-size: 30px;
+    position: relative;
+}
+
+.button::before {
+    content: '';
+    background-color: #f31d1d;
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: var(--eixoY);
+    left: var(--eixoX);
+    border-radius: 50%;
+    transform: translate(-50%);
+}
+
+

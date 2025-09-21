@@ -1,0 +1,49 @@
+/* PROPÍEDADES FORMATACAO DE TEXT
+( COLOR :MUDAR A COR DO TEXTO )
+( BACKGROUND-COLOR :MUDAR FUNDO DO TEXTO )
+( FONT-SIZE :MUDAR O TAMANHO DO TEXTO )
+( TEXT-ALIGN :CENTRALIZA O TEXTO )
+( TEXT-DECORATION :DECORA O TEXTO COM LINHAS EMBAIXO OU TIRA DECORACAO DO TEXTO )
+( TEXT-TRANSFORM :TRANSFORMA AS LETRA DO SEU TEXTO )
+( */
+
+/* UPPERCAS :DEIXA TODAS AS LETRAS DO TEXTO MAIUSCULAS  */
+.formtx-1 h1 {
+    color: rgb(240, 255, 24);
+    background-color: rgb(1, 189, 95);
+    font-size: 70px;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+/* LOWERCASE :DEIXA TODAS AS LETRAS MENUSCULAS */
+.formtx-2 h1 {
+    color: rgb(0, 38, 255);
+    background-color: rgb(128, 0, 167);
+    font-size: 70px;
+    text-decoration: line-through;
+    text-align: center;
+    text-transform: lowercase;
+}
+/* CAPITALIZE :DEIXA A PRIMEIRAS LETRAS DOS TEXTOS MAIUSCULA */
+.formtx-3 h1 {
+    text-transform: capitalize;
+    color: rgb(0, 18, 122);
+    background-color: rgb(0, 255, 255);
+    font-size: 70px;
+}
+/* (TEXT-INDENT :CRIA UM RECUO COMO UM PARAGRAFO NA PRIMEIRA LINHA DO TEXT) 
+   (LETTER-SPACING :COLOCA UM ESPAÇOMENTOS ENTRE AS LETRAS) 
+   (WHITE-SAPACE :NOWRAP DEIXA TEXTO SEM PODE QUEBRA LINHA) */
+.formtx-4 .t1 {
+    text-indent: 70px;
+    letter-spacing: 5px;
+    word-spacing: 10px;
+    white-space: nowrap;
+}
+/* (LINE-HEIGHT :ESPAÇAMENTO NA PARTE DE CIMA DO TEXTO)
+   (WORD-SPACING :COLOCA UM ESPAÇAMENTO ENTRE PALAVRAS) */
+.formtx-4 .t2 {
+    line-height: 3.8;
+    word-spacing: -2px;
+}

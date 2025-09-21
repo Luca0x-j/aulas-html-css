@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+</head>
+<body>
+    <h1>Form</h1>
+    <form name="signup" onsubmit="alert('Enviado o Formulario')" autocomplete="on" action="#" method="post">
+        Nome: <input type="text" name="name" placeholder="Digite seu Name"><br>
+        Idade: <input type="number" name="age" placeholder="Digite sua Idade"><br>
+        Senha: <input type="password" name="password" placeholder="Digite sua Senha"><br>
+        <button type="submit">Enviar</button>
+    </form>
+    <h2>Input</h2>
+    <form action="#">
+        <label>Input de Texto: </label><input type="text"><br>
+        <label>Input de Numero: </label><input type="number" min="0" max="99" step="5"><br>
+        <label>Input de Range: </label><input type="range" min="0" max="100" value="50"><br>
+        <label>Input de Cor: </label><input type="cor"><br>
+        <label>Input de Email: </label><input type="email"><br>
+        <label>Input de URL: </label><input type="url"><br>
+        <label>Input de Data: </label><input type="date"><br>
+        <label>Input de Semana do Ano: </label><input type="week"><br>
+        <label>Input de Ano e Mês: </label><input type="month"><br>
+        <label>Input de Caixa de Seleção: </label><input type="checkbox"> <input type="checkbox"><br>
+        <label>Input de Caixa de Seleção Unica: </label><input type="radio" name="aceita"> <input type="radio" name="aceita"><br>
+        <label>Input de Envio Vazio: </label><input type="hidden"><br>
+        <label>Input de Envia Arquivo: </label><input type="file" multiple><br>
+        <label>Input de Botão: </label><input type="submit" value="Enviar"><br>
+    </form>
+</body>
+</html>

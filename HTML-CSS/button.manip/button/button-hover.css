@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+
+    background-color: #101a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PARA SAIR DO CENTR0 E SO COLOCAR
+   TOP: 50%
+   LEFT: 50%
+   TRANSFORM: TRANSLATE(-50%, -50%)
+   (e colocar 110% no hover)*/
+.btn {
+    display: block;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    font-size: 11px;
+    font-weight: bold;
+    color: aliceblue;
+
+    margin: 0 15px;
+    padding: 10px 35px;
+
+    border: 2px solid rgb(0, 91, 211);
+    overflow: hidden;
+    
+    position: relative;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0%;
+        left: 0%;
+
+        width: 100%;
+        height: 100%;
+
+        background-color: rgb(0, 91, 211);
+        z-index: -1;
+
+        transition: .7s ease;
+    }
+}
+
+.btn-1 {
+    &::before {
+        width: 0;
+        height: 100%;
+        
+    }
+
+    &:hover {
+        &::before {
+            width: 100%;
+        }
+    }
+}
+
+.btn-2 {
+    &::before {
+        width: 100%;
+        height: 0;
+        
+    }
+
+    &:hover {
+        &::before {
+            height: 100%;
+        }
+    }
+}
+/* SAINDO DO CENTRO */
+.btn-3 {
+    &::before {
+        width: 110%;
+        height: 0;
+        transform: translate(-50%, -50%) rotate(45deg);
+        
+    }
+
+    &:hover {
+        &::before {
+            height: 350%;
+        }
+    }
+}
+/* SAINDO DO CENTRO */
+.btn-4 {
+    &::before {
+        width: 110%;
+        height: 0;
+        transform: translate(-50%, -50%) rotate(-45deg);
+        
+    }
+
+    &:hover {
+        &::before {
+            height: 350%;
+        }
+    }
+}
+/* SAINDO DO CENTRO */
+.btn-5 {
+    &::before {
+        width: 110%;
+        height: 0;
+        border-radius: 50%;  
+    }
+
+    &:hover {
+        &::before {
+            height: 350%;
+        }
+    }
+}
